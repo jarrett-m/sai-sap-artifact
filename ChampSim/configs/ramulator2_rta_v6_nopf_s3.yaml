@@ -1,0 +1,42 @@
+# Revision probe (reviewer D): v6_nopf with the 3-slots-per-turn DDR5 controller.
+# Our PF + Our Mapper: FP2 controller + SAI (bank-low) mapper + bg_bank (chain + ms=2 + sort).
+Frontend:
+  impl: GEM5
+  clock_ratio: 4
+  num_cores: 7
+
+MemorySystem:
+  impl: GenericDRAM
+  clock_ratio: 4
+  DRAM:
+    impl: DDR5
+    org:
+      preset: DDR5_8Gb_x8
+      channel: 4
+      rank: 4
+    timing:
+      preset: DDR5_3200BN
+    RFM:
+      BRC: 2
+
+  Controller:
+    impl: RTA_DDR5_S3
+    prefetch_enable: false
+    prefetcher_kind: rta
+    prefetch_multi_step: 6
+    prefetch_cache_size: 128
+    prefetch_address_layout: SAI
+    prefetch_col_stride_cli: 8
+    stage_untrig_conf: 6
+    stage_manufacture_wmode: 1
+    stage_replace: true
+    Scheduler:
+      impl: RTA_DDR5_Scheduler
+    RefreshManager:
+      impl: AllBank
+    RowPolicy:
+      impl: OpenRowPolicy
+      cap: 4
+
+  AddrMapper:
+    impl: SAI

@@ -1,0 +1,50 @@
+Frontend:
+  impl: SimpleO3
+  clock_ratio: 4
+  llc_capacity_per_core: 2MB
+  llc_num_mshr_per_core: 16
+  inst_window_depth: 512
+  num_expected_insts: 100000
+  traces:
+    - /home/jarrett/flexprof2/traces/htraces/cg/core_0-2
+    - /home/jarrett/flexprof2/traces/htraces/cg/core_1-2
+    - /home/jarrett/flexprof2/traces/htraces/cg/core_2-2
+    - /home/jarrett/flexprof2/traces/htraces/cg/core_3-2
+    - /home/jarrett/flexprof2/traces/htraces/cg/core_4-2
+
+  Translation:
+    impl: RandomTranslation
+    max_addr: 2147483648
+
+MemorySystem:
+  impl: GenericDRAM
+  clock_ratio: 4
+  DRAM:
+    impl: DDR4
+    org:
+      preset: DDR4_8Gb_x4
+      channel: 1
+      rank: 4
+    timing:
+      preset: DDR4_2400R
+
+  Controller:
+    impl: SecMCQueueFCFS
+    violation_limit: 4
+    period_requests: 1000
+    period_cycles: 0
+    b: 6
+    d: 160
+    enable_dynamic_d: false
+    enable_dynamic_b: false
+    violation_delays: []
+    wr_low_watermark: 0.2
+    wr_high_watermark: 0.8
+    Scheduler:
+      impl: SecMCFCFS
+    RowPolicy:
+      impl: OpenRowPolicy
+      cap: 4
+
+  AddrMapper:
+    impl: RoBaRaCoCh

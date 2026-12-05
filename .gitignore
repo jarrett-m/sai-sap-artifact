@@ -1,0 +1,26 @@
+# Workload traces (downloaded separately, see README) and everything the artifact generates.
+/traces/
+/results/
+/logs/
+
+# Build outputs
+ramulator2/build/
+ramulator2/ext/
+ramulator2/libramulator.so
+ramulator2/ramulator2
+ChampSim/bin/
+ChampSim/.csconfig/
+ChampSim/_configuration.mk
+ChampSim/test/bin/
+ChampSim/traces/
+ChampSim/vcpkg/
+ChampSim/vcpkg_installed/
+
+# Python / editors
+/.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+*.swp
+.DS_Store

@@ -1,0 +1,32 @@
+# Non-secure baseline: Generic controller + FRFCFS + MOP4CLXOR.
+Frontend:
+  impl: GEM5
+  clock_ratio: 4
+  num_cores: 7
+
+MemorySystem:
+  impl: GenericDRAM
+  clock_ratio: 3
+  DRAM:
+    impl: DDR4
+    org:
+      preset: DDR4_8Gb_x8
+      channel: 2
+      rank: 4
+    timing:
+      preset: DDR4_2400R
+
+  Controller:
+    impl: Generic
+    wr_low_watermark: 0.2
+    wr_high_watermark: 0.8
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    RowPolicy:
+      impl: OpenRowPolicy
+      cap: 4
+
+  AddrMapper:
+    impl: MOP4CLXOR

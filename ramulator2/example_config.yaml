@@ -1,0 +1,57 @@
+Frontend:
+  impl: SimpleO3
+  clock_ratio: 4
+  llc_capacity_per_core: 2MB
+  llc_num_mshr_per_core: 16
+  num_expected_insts: 25000
+  traces: 
+    - ramulator2/verilog_verification/traces/t5f.trace
+    - ramulator2/verilog_verification/traces/t4f.trace
+    - ramulator2/verilog_verification/traces/t7f.trace
+
+
+
+
+  Translation:
+    impl: RandomTranslation
+    max_addr: 2147483648
+              
+
+# MemorySystem:
+#   impl: GenericDRAM
+#   clock_ratio: 4
+#   DRAM:
+#     impl: DDR4
+#     org:
+#       preset: DDR4_8Gb_x4
+#       channel: 1
+#       rank: 4
+#     timing:
+#       preset: DDR4_2400R
+MemorySystem:
+  impl: GenericDRAM
+  clock_ratio: 4
+  DRAM:
+    impl: DDR5
+    org:
+      preset: DDR5_8Gb_x4
+      channel: 1
+      rank: 4
+    timing:
+      preset: DDR5_3200AN
+    RFM:
+      BRC: 2
+
+  Controller:
+    impl: Generic
+    Scheduler:
+      impl: FRFCFS
+    RefreshManager:
+      impl: AllBank
+    RowPolicy:
+      impl: OpenRowPolicy
+      cap: 4
+    plugins:
+
+  AddrMapper:
+    impl: RoBaRaCoCh

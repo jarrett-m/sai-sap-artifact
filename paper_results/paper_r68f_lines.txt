@@ -1,0 +1,294 @@
+bt__mop4_sandbox|Simulation finished CPU 4 instructions: 25000001 cycles: 9662526 cumulative IPC: 2.587
+bt__mop4_sandbox|Simulation finished CPU 2 instructions: 25000002 cycles: 9699593 cumulative IPC: 2.577
+bt__mop4_sandbox|Simulation finished CPU 0 instructions: 25000001 cycles: 9720024 cumulative IPC: 2.572
+bt__mop4_sandbox|Simulation finished CPU 1 instructions: 25000003 cycles: 9746743 cumulative IPC: 2.565
+bt__mop4_sandbox|Simulation finished CPU 3 instructions: 25000001 cycles: 9748256 cumulative IPC: 2.565
+bt__mop4_sandbox|Simulation finished CPU 6 instructions: 25000004 cycles: 9776312 cumulative IPC: 2.557
+bt__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 9802633 cumulative IPC: 2.55
+bwaves__mop4_sandbox|Simulation finished CPU 4 instructions: 25000000 cycles: 20480877 cumulative IPC: 1.221
+bwaves__mop4_sandbox|Simulation finished CPU 1 instructions: 25000000 cycles: 20577019 cumulative IPC: 1.215
+bwaves__mop4_sandbox|Simulation finished CPU 6 instructions: 25000000 cycles: 20600132 cumulative IPC: 1.214
+bwaves__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 20664701 cumulative IPC: 1.21
+bwaves__mop4_sandbox|Simulation finished CPU 2 instructions: 25000000 cycles: 20787251 cumulative IPC: 1.203
+bwaves__mop4_sandbox|Simulation finished CPU 5 instructions: 25000000 cycles: 20900634 cumulative IPC: 1.196
+bwaves__mop4_sandbox|Simulation finished CPU 3 instructions: 25000000 cycles: 20977941 cumulative IPC: 1.192
+cactuBSSN__mop4_sandbox|Simulation finished CPU 0 instructions: 25000003 cycles: 23636340 cumulative IPC: 1.058
+cactuBSSN__mop4_sandbox|Simulation finished CPU 5 instructions: 25000003 cycles: 23695690 cumulative IPC: 1.055
+cactuBSSN__mop4_sandbox|Simulation finished CPU 4 instructions: 25000003 cycles: 24403119 cumulative IPC: 1.024
+cactuBSSN__mop4_sandbox|Simulation finished CPU 3 instructions: 25000003 cycles: 24482103 cumulative IPC: 1.021
+cactuBSSN__mop4_sandbox|Simulation finished CPU 6 instructions: 25000004 cycles: 25313419 cumulative IPC: 0.9876
+cactuBSSN__mop4_sandbox|Simulation finished CPU 1 instructions: 25000003 cycles: 25647693 cumulative IPC: 0.9747
+cactuBSSN__mop4_sandbox|Simulation finished CPU 2 instructions: 25000001 cycles: 26942569 cumulative IPC: 0.9279
+cam4__mop4_sandbox|Simulation finished CPU 6 instructions: 25000002 cycles: 53072163 cumulative IPC: 0.4711
+cam4__mop4_sandbox|Simulation finished CPU 4 instructions: 25000001 cycles: 53392533 cumulative IPC: 0.4682
+cam4__mop4_sandbox|Simulation finished CPU 2 instructions: 25000000 cycles: 53724853 cumulative IPC: 0.4653
+cam4__mop4_sandbox|Simulation finished CPU 1 instructions: 25000001 cycles: 53867688 cumulative IPC: 0.4641
+cam4__mop4_sandbox|Simulation finished CPU 5 instructions: 25000003 cycles: 53883097 cumulative IPC: 0.464
+cam4__mop4_sandbox|Simulation finished CPU 0 instructions: 25000003 cycles: 54586469 cumulative IPC: 0.458
+cam4__mop4_sandbox|Simulation finished CPU 3 instructions: 25000000 cycles: 55097504 cumulative IPC: 0.4537
+cg__mop4_sandbox|Simulation finished CPU 3 instructions: 25000000 cycles: 26528552 cumulative IPC: 0.9424
+cg__mop4_sandbox|Simulation finished CPU 4 instructions: 25000000 cycles: 26529316 cumulative IPC: 0.9424
+cg__mop4_sandbox|Simulation finished CPU 6 instructions: 25000000 cycles: 26588694 cumulative IPC: 0.9402
+cg__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 26591444 cumulative IPC: 0.9402
+cg__mop4_sandbox|Simulation finished CPU 2 instructions: 25000000 cycles: 26618347 cumulative IPC: 0.9392
+cg__mop4_sandbox|Simulation finished CPU 5 instructions: 25000000 cycles: 26667728 cumulative IPC: 0.9375
+cg__mop4_sandbox|Simulation finished CPU 1 instructions: 25000001 cycles: 26726483 cumulative IPC: 0.9354
+dc__mop4_sandbox|Simulation finished CPU 5 instructions: 25000001 cycles: 7936051 cumulative IPC: 3.15
+dc__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15
+dc__mop4_sandbox|Simulation finished CPU 3 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15
+dc__mop4_sandbox|Simulation finished CPU 2 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15
+dc__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15
+dc__mop4_sandbox|Simulation finished CPU 0 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15
+dc__mop4_sandbox|Simulation finished CPU 6 instructions: 25000002 cycles: 8001166 cumulative IPC: 3.125
+deepsjeng__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 29554573 cumulative IPC: 0.8459
+deepsjeng__mop4_sandbox|Simulation finished CPU 0 instructions: 25000001 cycles: 29566144 cumulative IPC: 0.8456
+deepsjeng__mop4_sandbox|Simulation finished CPU 3 instructions: 25000001 cycles: 29574417 cumulative IPC: 0.8453
+deepsjeng__mop4_sandbox|Simulation finished CPU 4 instructions: 25000001 cycles: 29603768 cumulative IPC: 0.8445
+deepsjeng__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 29726929 cumulative IPC: 0.841
+deepsjeng__mop4_sandbox|Simulation finished CPU 5 instructions: 25000001 cycles: 29756839 cumulative IPC: 0.8401
+deepsjeng__mop4_sandbox|Simulation finished CPU 2 instructions: 25000001 cycles: 29767160 cumulative IPC: 0.8399
+ep__mop4_sandbox|Simulation finished CPU 1 instructions: 25000000 cycles: 18827323 cumulative IPC: 1.328
+ep__mop4_sandbox|Simulation finished CPU 5 instructions: 25000000 cycles: 18890012 cumulative IPC: 1.323
+ep__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 18950289 cumulative IPC: 1.319
+ep__mop4_sandbox|Simulation finished CPU 2 instructions: 25000000 cycles: 18975756 cumulative IPC: 1.317
+ep__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 19149200 cumulative IPC: 1.306
+ep__mop4_sandbox|Simulation finished CPU 4 instructions: 25000000 cycles: 19162101 cumulative IPC: 1.305
+ep__mop4_sandbox|Simulation finished CPU 3 instructions: 25000000 cycles: 19439021 cumulative IPC: 1.286
+fotonik3d__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 76175669 cumulative IPC: 0.3282
+fotonik3d__mop4_sandbox|Simulation finished CPU 0 instructions: 25000002 cycles: 76837626 cumulative IPC: 0.3254
+fotonik3d__mop4_sandbox|Simulation finished CPU 6 instructions: 25000003 cycles: 76866037 cumulative IPC: 0.3252
+fotonik3d__mop4_sandbox|Simulation finished CPU 2 instructions: 25000000 cycles: 77051944 cumulative IPC: 0.3245
+fotonik3d__mop4_sandbox|Simulation finished CPU 1 instructions: 25000000 cycles: 77182192 cumulative IPC: 0.3239
+fotonik3d__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 77207174 cumulative IPC: 0.3238
+fotonik3d__mop4_sandbox|Simulation finished CPU 3 instructions: 25000003 cycles: 77427761 cumulative IPC: 0.3229
+ft__mop4_sandbox|Simulation finished CPU 5 instructions: 25000000 cycles: 22776806 cumulative IPC: 1.098
+ft__mop4_sandbox|Simulation finished CPU 3 instructions: 25000004 cycles: 23030075 cumulative IPC: 1.086
+ft__mop4_sandbox|Simulation finished CPU 6 instructions: 25000004 cycles: 23553656 cumulative IPC: 1.061
+ft__mop4_sandbox|Simulation finished CPU 2 instructions: 25000002 cycles: 23605817 cumulative IPC: 1.059
+ft__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 24164986 cumulative IPC: 1.035
+ft__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 25073229 cumulative IPC: 0.9971
+ft__mop4_sandbox|Simulation finished CPU 4 instructions: 25000004 cycles: 25569734 cumulative IPC: 0.9777
+gcc__mop4_sandbox|Simulation finished CPU 4 instructions: 25000000 cycles: 63676004 cumulative IPC: 0.3926
+gcc__mop4_sandbox|Simulation finished CPU 2 instructions: 25000004 cycles: 63775538 cumulative IPC: 0.392
+gcc__mop4_sandbox|Simulation finished CPU 1 instructions: 25000004 cycles: 63801078 cumulative IPC: 0.3918
+gcc__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 63830508 cumulative IPC: 0.3917
+gcc__mop4_sandbox|Simulation finished CPU 3 instructions: 25000000 cycles: 64196595 cumulative IPC: 0.3894
+gcc__mop4_sandbox|Simulation finished CPU 5 instructions: 25000000 cycles: 64252651 cumulative IPC: 0.3891
+gcc__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 64252842 cumulative IPC: 0.3891
+is__mop4_sandbox|Simulation finished CPU 6 instructions: 25000002 cycles: 16609341 cumulative IPC: 1.505
+is__mop4_sandbox|Simulation finished CPU 3 instructions: 25000002 cycles: 16910181 cumulative IPC: 1.478
+is__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 16910716 cumulative IPC: 1.478
+is__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 16910858 cumulative IPC: 1.478
+is__mop4_sandbox|Simulation finished CPU 2 instructions: 25000002 cycles: 16911174 cumulative IPC: 1.478
+is__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 16911610 cumulative IPC: 1.478
+is__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 16911813 cumulative IPC: 1.478
+lbm__mop4_sandbox|Simulation finished CPU 2 instructions: 25000004 cycles: 260986719 cumulative IPC: 0.09579
+lbm__mop4_sandbox|Simulation finished CPU 6 instructions: 25000003 cycles: 261668155 cumulative IPC: 0.09554
+lbm__mop4_sandbox|Simulation finished CPU 1 instructions: 25000000 cycles: 261837163 cumulative IPC: 0.09548
+lbm__mop4_sandbox|Simulation finished CPU 3 instructions: 25000003 cycles: 262035557 cumulative IPC: 0.09541
+lbm__mop4_sandbox|Simulation finished CPU 4 instructions: 25000003 cycles: 262358835 cumulative IPC: 0.09529
+lbm__mop4_sandbox|Simulation finished CPU 0 instructions: 25000003 cycles: 263098572 cumulative IPC: 0.09502
+lbm__mop4_sandbox|Simulation finished CPU 5 instructions: 25000003 cycles: 263491435 cumulative IPC: 0.09488
+lu__mop4_sandbox|Simulation finished CPU 1 instructions: 25000001 cycles: 26830594 cumulative IPC: 0.9318
+lu__mop4_sandbox|Simulation finished CPU 3 instructions: 25000000 cycles: 26947815 cumulative IPC: 0.9277
+lu__mop4_sandbox|Simulation finished CPU 4 instructions: 25000003 cycles: 26978508 cumulative IPC: 0.9267
+lu__mop4_sandbox|Simulation finished CPU 6 instructions: 25000004 cycles: 27015981 cumulative IPC: 0.9254
+lu__mop4_sandbox|Simulation finished CPU 0 instructions: 25000000 cycles: 27142130 cumulative IPC: 0.9211
+lu__mop4_sandbox|Simulation finished CPU 5 instructions: 25000000 cycles: 27145511 cumulative IPC: 0.921
+lu__mop4_sandbox|Simulation finished CPU 2 instructions: 25000001 cycles: 27152544 cumulative IPC: 0.9207
+mg__mop4_sandbox|Simulation finished CPU 4 instructions: 25000003 cycles: 87208641 cumulative IPC: 0.2867
+mg__mop4_sandbox|Simulation finished CPU 1 instructions: 25000001 cycles: 87339288 cumulative IPC: 0.2862
+mg__mop4_sandbox|Simulation finished CPU 2 instructions: 25000003 cycles: 87390166 cumulative IPC: 0.2861
+mg__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 87501433 cumulative IPC: 0.2857
+mg__mop4_sandbox|Simulation finished CPU 0 instructions: 25000003 cycles: 89402134 cumulative IPC: 0.2796
+mg__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 89439276 cumulative IPC: 0.2795
+mg__mop4_sandbox|Simulation finished CPU 3 instructions: 25000003 cycles: 89842506 cumulative IPC: 0.2783
+omnetpp__mop4_sandbox|Simulation finished CPU 0 instructions: 25000002 cycles: 333012187 cumulative IPC: 0.07507
+omnetpp__mop4_sandbox|Simulation finished CPU 2 instructions: 25000003 cycles: 333249782 cumulative IPC: 0.07502
+omnetpp__mop4_sandbox|Simulation finished CPU 6 instructions: 25000004 cycles: 333490195 cumulative IPC: 0.07496
+omnetpp__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 333782714 cumulative IPC: 0.0749
+omnetpp__mop4_sandbox|Simulation finished CPU 3 instructions: 25000002 cycles: 333825748 cumulative IPC: 0.07489
+omnetpp__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 333883722 cumulative IPC: 0.07488
+omnetpp__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 334385494 cumulative IPC: 0.07476
+perl__mop4_sandbox|Simulation finished CPU 0 instructions: 25000002 cycles: 12243370 cumulative IPC: 2.042
+perl__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 12291349 cumulative IPC: 2.034
+perl__mop4_sandbox|Simulation finished CPU 5 instructions: 25000001 cycles: 12316299 cumulative IPC: 2.03
+perl__mop4_sandbox|Simulation finished CPU 6 instructions: 25000003 cycles: 12392248 cumulative IPC: 2.017
+perl__mop4_sandbox|Simulation finished CPU 3 instructions: 25000002 cycles: 12430529 cumulative IPC: 2.011
+perl__mop4_sandbox|Simulation finished CPU 2 instructions: 25000002 cycles: 12436416 cumulative IPC: 2.01
+perl__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 12567601 cumulative IPC: 1.989
+roms__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 97571098 cumulative IPC: 0.2562
+roms__mop4_sandbox|Simulation finished CPU 2 instructions: 25000002 cycles: 97734027 cumulative IPC: 0.2558
+roms__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 97800695 cumulative IPC: 0.2556
+roms__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 98125175 cumulative IPC: 0.2548
+roms__mop4_sandbox|Simulation finished CPU 0 instructions: 25000001 cycles: 98635693 cumulative IPC: 0.2535
+roms__mop4_sandbox|Simulation finished CPU 3 instructions: 25000001 cycles: 98851360 cumulative IPC: 0.2529
+roms__mop4_sandbox|Simulation finished CPU 5 instructions: 25000003 cycles: 99289904 cumulative IPC: 0.2518
+sp__mop4_sandbox|Simulation finished CPU 1 instructions: 25000001 cycles: 144031258 cumulative IPC: 0.1736
+sp__mop4_sandbox|Simulation finished CPU 0 instructions: 25000004 cycles: 144783237 cumulative IPC: 0.1727
+sp__mop4_sandbox|Simulation finished CPU 4 instructions: 25000004 cycles: 148710472 cumulative IPC: 0.1681
+sp__mop4_sandbox|Simulation finished CPU 2 instructions: 25000001 cycles: 149533556 cumulative IPC: 0.1672
+sp__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 149841202 cumulative IPC: 0.1668
+sp__mop4_sandbox|Simulation finished CPU 5 instructions: 25000001 cycles: 150883757 cumulative IPC: 0.1657
+sp__mop4_sandbox|Simulation finished CPU 3 instructions: 25000001 cycles: 151331815 cumulative IPC: 0.1652
+ua__mop4_sandbox|Simulation finished CPU 1 instructions: 25000002 cycles: 14676023 cumulative IPC: 1.703
+ua__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 14996815 cumulative IPC: 1.667
+ua__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 15088014 cumulative IPC: 1.657
+ua__mop4_sandbox|Simulation finished CPU 2 instructions: 25000003 cycles: 15092239 cumulative IPC: 1.656
+ua__mop4_sandbox|Simulation finished CPU 3 instructions: 25000002 cycles: 15102451 cumulative IPC: 1.655
+ua__mop4_sandbox|Simulation finished CPU 0 instructions: 25000002 cycles: 15153375 cumulative IPC: 1.65
+ua__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 15190624 cumulative IPC: 1.646
+xalanc__mop4_sandbox|Simulation finished CPU 0 instructions: 25000002 cycles: 119592298 cumulative IPC: 0.209
+xalanc__mop4_sandbox|Simulation finished CPU 1 instructions: 25000000 cycles: 139373393 cumulative IPC: 0.1794
+xalanc__mop4_sandbox|Simulation finished CPU 6 instructions: 25000001 cycles: 139934615 cumulative IPC: 0.1787
+xalanc__mop4_sandbox|Simulation finished CPU 3 instructions: 25000002 cycles: 140880543 cumulative IPC: 0.1775
+xalanc__mop4_sandbox|Simulation finished CPU 5 instructions: 25000002 cycles: 142223391 cumulative IPC: 0.1758
+xalanc__mop4_sandbox|Simulation finished CPU 2 instructions: 25000001 cycles: 153839681 cumulative IPC: 0.1625
+xalanc__mop4_sandbox|Simulation finished CPU 4 instructions: 25000002 cycles: 158476552 cumulative IPC: 0.1578
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000003 cycles: 45660884 cumulative IPC: 0.5475 (Simulation time: 00 hr 48 min 05 sec)
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000003 cycles: 45795269 cumulative IPC: 0.5459 (Simulation time: 00 hr 48 min 10 sec)
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 46144086 cumulative IPC: 0.5418 (Simulation time: 00 hr 48 min 24 sec)
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000003 cycles: 46230105 cumulative IPC: 0.5408 (Simulation time: 00 hr 48 min 28 sec)
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000003 cycles: 46238790 cumulative IPC: 0.5407 (Simulation time: 00 hr 48 min 28 sec)
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 46594959 cumulative IPC: 0.5365 (Simulation time: 00 hr 48 min 43 sec)
+cam4__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000000 cycles: 46651425 cumulative IPC: 0.5359 (Simulation time: 00 hr 48 min 45 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000004 cycles: 8914918 cumulative IPC: 2.804 (Simulation time: 00 hr 14 min 55 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 8950115 cumulative IPC: 2.793 (Simulation time: 00 hr 14 min 58 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000004 cycles: 8952411 cumulative IPC: 2.793 (Simulation time: 00 hr 14 min 58 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000003 cycles: 8961819 cumulative IPC: 2.79 (Simulation time: 00 hr 14 min 59 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000003 cycles: 8962493 cumulative IPC: 2.789 (Simulation time: 00 hr 14 min 59 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000001 cycles: 8964782 cumulative IPC: 2.789 (Simulation time: 00 hr 14 min 59 sec)
+bt__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000003 cycles: 8965270 cumulative IPC: 2.789 (Simulation time: 00 hr 14 min 59 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 123206127 cumulative IPC: 0.2029 (Simulation time: 01 hr 59 min 17 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000004 cycles: 123666433 cumulative IPC: 0.2022 (Simulation time: 01 hr 59 min 36 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000004 cycles: 124107368 cumulative IPC: 0.2014 (Simulation time: 01 hr 59 min 54 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000001 cycles: 124703711 cumulative IPC: 0.2005 (Simulation time: 02 hr 00 min 17 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000004 cycles: 124854944 cumulative IPC: 0.2002 (Simulation time: 02 hr 00 min 23 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000003 cycles: 125617820 cumulative IPC: 0.199 (Simulation time: 02 hr 00 min 53 sec)
+sp__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000001 cycles: 125694231 cumulative IPC: 0.1989 (Simulation time: 02 hr 00 min 56 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000003 cycles: 20334188 cumulative IPC: 1.229 (Simulation time: 00 hr 24 min 28 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000000 cycles: 20736129 cumulative IPC: 1.206 (Simulation time: 00 hr 24 min 47 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000001 cycles: 20855440 cumulative IPC: 1.199 (Simulation time: 00 hr 24 min 52 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000001 cycles: 20954513 cumulative IPC: 1.193 (Simulation time: 00 hr 24 min 57 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 21271368 cumulative IPC: 1.175 (Simulation time: 00 hr 25 min 12 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000000 cycles: 21676413 cumulative IPC: 1.153 (Simulation time: 00 hr 25 min 31 sec)
+ft__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 22607100 cumulative IPC: 1.106 (Simulation time: 00 hr 26 min 15 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000003 cycles: 235570629 cumulative IPC: 0.1061 (Simulation time: 04 hr 22 min 46 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000000 cycles: 235801580 cumulative IPC: 0.106 (Simulation time: 04 hr 22 min 57 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 236045471 cumulative IPC: 0.1059 (Simulation time: 04 hr 23 min 08 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000000 cycles: 236132018 cumulative IPC: 0.1059 (Simulation time: 04 hr 23 min 12 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000000 cycles: 236357162 cumulative IPC: 0.1058 (Simulation time: 04 hr 23 min 23 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000003 cycles: 236514677 cumulative IPC: 0.1057 (Simulation time: 04 hr 23 min 30 sec)
+lbm__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000003 cycles: 236541130 cumulative IPC: 0.1057 (Simulation time: 04 hr 23 min 31 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000003 cycles: 70971061 cumulative IPC: 0.3523 (Simulation time: 01 hr 16 min 36 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000002 cycles: 71232855 cumulative IPC: 0.351 (Simulation time: 01 hr 16 min 47 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000001 cycles: 71391536 cumulative IPC: 0.3502 (Simulation time: 01 hr 16 min 53 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 71436269 cumulative IPC: 0.35 (Simulation time: 01 hr 16 min 55 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000001 cycles: 71518378 cumulative IPC: 0.3496 (Simulation time: 01 hr 16 min 59 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000002 cycles: 71675957 cumulative IPC: 0.3488 (Simulation time: 01 hr 17 min 05 sec)
+mg__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000004 cycles: 73519668 cumulative IPC: 0.34 (Simulation time: 01 hr 18 min 23 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000001 cycles: 20198305 cumulative IPC: 1.238 (Simulation time: 00 hr 34 min 20 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000003 cycles: 20967244 cumulative IPC: 1.192 (Simulation time: 00 hr 35 min 12 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000003 cycles: 21180133 cumulative IPC: 1.18 (Simulation time: 00 hr 35 min 26 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000003 cycles: 21791306 cumulative IPC: 1.147 (Simulation time: 00 hr 36 min 06 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000003 cycles: 22595835 cumulative IPC: 1.106 (Simulation time: 00 hr 36 min 57 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000003 cycles: 23435725 cumulative IPC: 1.067 (Simulation time: 00 hr 37 min 50 sec)
+cactuBSSN__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000003 cycles: 24922436 cumulative IPC: 1.003 (Simulation time: 00 hr 39 min 23 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000000 cycles: 21533792 cumulative IPC: 1.161 (Simulation time: 00 hr 17 min 31 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000000 cycles: 21589517 cumulative IPC: 1.158 (Simulation time: 00 hr 17 min 33 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000000 cycles: 21591896 cumulative IPC: 1.158 (Simulation time: 00 hr 17 min 33 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000000 cycles: 21628996 cumulative IPC: 1.156 (Simulation time: 00 hr 17 min 34 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000000 cycles: 21646073 cumulative IPC: 1.155 (Simulation time: 00 hr 17 min 35 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 22422375 cumulative IPC: 1.115 (Simulation time: 00 hr 18 min 01 sec)
+cg__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000001 cycles: 22516116 cumulative IPC: 1.11 (Simulation time: 00 hr 18 min 05 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000001 cycles: 62447165 cumulative IPC: 0.4003 (Simulation time: 01 hr 00 min 13 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000001 cycles: 62648484 cumulative IPC: 0.3991 (Simulation time: 01 hr 00 min 21 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000003 cycles: 62682848 cumulative IPC: 0.3988 (Simulation time: 01 hr 00 min 22 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000003 cycles: 62688419 cumulative IPC: 0.3988 (Simulation time: 01 hr 00 min 22 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000003 cycles: 62774613 cumulative IPC: 0.3983 (Simulation time: 01 hr 00 min 26 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000000 cycles: 62829223 cumulative IPC: 0.3979 (Simulation time: 01 hr 00 min 28 sec)
+fotonik3d__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000003 cycles: 62998649 cumulative IPC: 0.3968 (Simulation time: 01 hr 00 min 34 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000001 cycles: 23566470 cumulative IPC: 1.061 (Simulation time: 00 hr 27 min 29 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000001 cycles: 23608309 cumulative IPC: 1.059 (Simulation time: 00 hr 27 min 31 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000001 cycles: 23663631 cumulative IPC: 1.056 (Simulation time: 00 hr 27 min 34 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000001 cycles: 23720874 cumulative IPC: 1.054 (Simulation time: 00 hr 27 min 36 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000001 cycles: 23791058 cumulative IPC: 1.051 (Simulation time: 00 hr 27 min 40 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000004 cycles: 23794669 cumulative IPC: 1.051 (Simulation time: 00 hr 27 min 40 sec)
+lu__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000001 cycles: 23819573 cumulative IPC: 1.05 (Simulation time: 00 hr 27 min 41 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000000 cycles: 16606696 cumulative IPC: 1.505 (Simulation time: 00 hr 17 min 26 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000002 cycles: 16908283 cumulative IPC: 1.479 (Simulation time: 00 hr 17 min 43 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000002 cycles: 16908425 cumulative IPC: 1.479 (Simulation time: 00 hr 17 min 43 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000002 cycles: 16908434 cumulative IPC: 1.479 (Simulation time: 00 hr 17 min 43 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000002 cycles: 16908569 cumulative IPC: 1.479 (Simulation time: 00 hr 17 min 43 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 16908645 cumulative IPC: 1.479 (Simulation time: 00 hr 17 min 43 sec)
+is__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 16908780 cumulative IPC: 1.479 (Simulation time: 00 hr 17 min 43 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000001 cycles: 7936045 cumulative IPC: 3.15 (Simulation time: 00 hr 11 min 30 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15 (Simulation time: 00 hr 11 min 30 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15 (Simulation time: 00 hr 11 min 30 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15 (Simulation time: 00 hr 11 min 30 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15 (Simulation time: 00 hr 11 min 30 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000002 cycles: 7936104 cumulative IPC: 3.15 (Simulation time: 00 hr 11 min 30 sec)
+dc__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 8001147 cumulative IPC: 3.125 (Simulation time: 00 hr 11 min 34 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000001 cycles: 25899218 cumulative IPC: 0.9653 (Simulation time: 00 hr 23 min 33 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000001 cycles: 25924415 cumulative IPC: 0.9643 (Simulation time: 00 hr 23 min 34 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000001 cycles: 25997506 cumulative IPC: 0.9616 (Simulation time: 00 hr 23 min 36 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000001 cycles: 25998063 cumulative IPC: 0.9616 (Simulation time: 00 hr 23 min 37 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000001 cycles: 26007457 cumulative IPC: 0.9613 (Simulation time: 00 hr 23 min 37 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000001 cycles: 26017394 cumulative IPC: 0.9609 (Simulation time: 00 hr 23 min 37 sec)
+deepsjeng__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 26134144 cumulative IPC: 0.9566 (Simulation time: 00 hr 23 min 42 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000001 cycles: 83188333 cumulative IPC: 0.3005 (Simulation time: 01 hr 44 min 36 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000001 cycles: 83226502 cumulative IPC: 0.3004 (Simulation time: 01 hr 44 min 37 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000001 cycles: 83250618 cumulative IPC: 0.3003 (Simulation time: 01 hr 44 min 38 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000002 cycles: 83256397 cumulative IPC: 0.3003 (Simulation time: 01 hr 44 min 39 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 83484587 cumulative IPC: 0.2995 (Simulation time: 01 hr 44 min 49 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000001 cycles: 83727197 cumulative IPC: 0.2986 (Simulation time: 01 hr 45 min 00 sec)
+roms__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000001 cycles: 83797155 cumulative IPC: 0.2983 (Simulation time: 01 hr 45 min 03 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000000 cycles: 17699208 cumulative IPC: 1.412 (Simulation time: 00 hr 17 min 36 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000000 cycles: 17838191 cumulative IPC: 1.401 (Simulation time: 00 hr 17 min 41 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000000 cycles: 17863990 cumulative IPC: 1.399 (Simulation time: 00 hr 17 min 42 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000000 cycles: 17870950 cumulative IPC: 1.399 (Simulation time: 00 hr 17 min 42 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 17917874 cumulative IPC: 1.395 (Simulation time: 00 hr 17 min 44 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000000 cycles: 17959328 cumulative IPC: 1.392 (Simulation time: 00 hr 17 min 45 sec)
+ep__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000000 cycles: 17980994 cumulative IPC: 1.39 (Simulation time: 00 hr 17 min 46 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000004 cycles: 14090208 cumulative IPC: 1.774 (Simulation time: 00 hr 13 min 37 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000003 cycles: 14333174 cumulative IPC: 1.744 (Simulation time: 00 hr 13 min 47 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 14351582 cumulative IPC: 1.742 (Simulation time: 00 hr 13 min 48 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000002 cycles: 14418071 cumulative IPC: 1.734 (Simulation time: 00 hr 13 min 51 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 14430747 cumulative IPC: 1.732 (Simulation time: 00 hr 13 min 51 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 14433215 cumulative IPC: 1.732 (Simulation time: 00 hr 13 min 51 sec)
+ua__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000002 cycles: 14436412 cumulative IPC: 1.732 (Simulation time: 00 hr 13 min 51 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000002 cycles: 44396967 cumulative IPC: 0.5631 (Simulation time: 00 hr 36 min 52 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 44498435 cumulative IPC: 0.5618 (Simulation time: 00 hr 36 min 55 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000004 cycles: 44557966 cumulative IPC: 0.5611 (Simulation time: 00 hr 36 min 57 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000000 cycles: 44562405 cumulative IPC: 0.561 (Simulation time: 00 hr 36 min 57 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000002 cycles: 44598932 cumulative IPC: 0.5606 (Simulation time: 00 hr 36 min 58 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000002 cycles: 44664869 cumulative IPC: 0.5597 (Simulation time: 00 hr 37 min 00 sec)
+gcc__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 44696577 cumulative IPC: 0.5593 (Simulation time: 00 hr 37 min 01 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000000 cycles: 18508653 cumulative IPC: 1.351 (Simulation time: 00 hr 17 min 05 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 18577673 cumulative IPC: 1.346 (Simulation time: 00 hr 17 min 08 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000000 cycles: 18603326 cumulative IPC: 1.344 (Simulation time: 00 hr 17 min 09 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000000 cycles: 18644454 cumulative IPC: 1.341 (Simulation time: 00 hr 17 min 11 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000000 cycles: 18653409 cumulative IPC: 1.34 (Simulation time: 00 hr 17 min 11 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000000 cycles: 18658627 cumulative IPC: 1.34 (Simulation time: 00 hr 17 min 11 sec)
+bwaves__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000000 cycles: 18662834 cumulative IPC: 1.34 (Simulation time: 00 hr 17 min 11 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000002 cycles: 250455346 cumulative IPC: 0.09982 (Simulation time: 02 hr 33 min 45 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000000 cycles: 252681368 cumulative IPC: 0.09894 (Simulation time: 02 hr 34 min 42 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000002 cycles: 252822619 cumulative IPC: 0.09888 (Simulation time: 02 hr 34 min 46 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000004 cycles: 253129489 cumulative IPC: 0.09876 (Simulation time: 02 hr 34 min 54 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000004 cycles: 253258937 cumulative IPC: 0.09871 (Simulation time: 02 hr 34 min 57 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000002 cycles: 253637542 cumulative IPC: 0.09857 (Simulation time: 02 hr 35 min 07 sec)
+omnetpp__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000000 cycles: 253717096 cumulative IPC: 0.09853 (Simulation time: 02 hr 35 min 09 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000003 cycles: 11714273 cumulative IPC: 2.134 (Simulation time: 00 hr 14 min 01 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000002 cycles: 11729747 cumulative IPC: 2.131 (Simulation time: 00 hr 14 min 02 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000002 cycles: 11763636 cumulative IPC: 2.125 (Simulation time: 00 hr 14 min 04 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 11775945 cumulative IPC: 2.123 (Simulation time: 00 hr 14 min 05 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 11776108 cumulative IPC: 2.123 (Simulation time: 00 hr 14 min 05 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000002 cycles: 11798059 cumulative IPC: 2.119 (Simulation time: 00 hr 14 min 06 sec)
+perl__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000001 cycles: 11896609 cumulative IPC: 2.101 (Simulation time: 00 hr 14 min 11 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 2 instructions: 25000002 cycles: 110052481 cumulative IPC: 0.2272 (Simulation time: 01 hr 24 min 35 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 0 instructions: 25000000 cycles: 111135321 cumulative IPC: 0.225 (Simulation time: 01 hr 25 min 14 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 5 instructions: 25000002 cycles: 112233683 cumulative IPC: 0.2227 (Simulation time: 01 hr 25 min 53 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 4 instructions: 25000002 cycles: 113795238 cumulative IPC: 0.2197 (Simulation time: 01 hr 26 min 49 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 1 instructions: 25000002 cycles: 115855482 cumulative IPC: 0.2158 (Simulation time: 01 hr 28 min 03 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 6 instructions: 25000001 cycles: 122893692 cumulative IPC: 0.2034 (Simulation time: 01 hr 32 min 15 sec)
+xalanc__mop4_sandbox_ddr4|Simulation finished CPU 3 instructions: 25000000 cycles: 134984915 cumulative IPC: 0.1852 (Simulation time: 01 hr 39 min 26 sec)

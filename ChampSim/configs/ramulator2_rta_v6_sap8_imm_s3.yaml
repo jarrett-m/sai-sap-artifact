@@ -1,0 +1,43 @@
+# Revision (reviewers B/D): SAP issue-time ablation 'imm'; otherwise identical to ramulator2_rta_v6_sap8_s3.yaml.
+# Revision: DDR5 with 3 request slots per turn (RTA_DDR5_S3); otherwise identical to ramulator2_rta_v6_sap8.yaml.
+# Our PF + Our Mapper: FP2 controller + SAI (bank-low) mapper + bg_bank (chain + ms=2 + sort).
+Frontend:
+  impl: GEM5
+  clock_ratio: 4
+  num_cores: 7
+
+MemorySystem:
+  impl: GenericDRAM
+  clock_ratio: 4
+  DRAM:
+    impl: DDR5
+    org:
+      preset: DDR5_8Gb_x8
+      channel: 4
+      rank: 4
+    timing:
+      preset: DDR5_3200BN
+    RFM:
+      BRC: 2
+
+  Controller:
+    impl: RTA_DDR5_S3
+    prefetch_enable: true
+    prefetcher_kind: sap
+    sap_issue_policy: immediate
+    prefetch_multi_step: 4
+    prefetch_cache_size: 8
+    prefetch_address_layout: SAI
+    prefetch_col_stride_cli: 8
+    pf_chain_enable: false
+    bg_bank_sort_by_score: true
+    Scheduler:
+      impl: RTA_DDR5_Scheduler
+    RefreshManager:
+      impl: AllBank
+    RowPolicy:
+      impl: OpenRowPolicy
+      cap: 4
+
+  AddrMapper:
+    impl: SAI

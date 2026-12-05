@@ -1,0 +1,12 @@
+--std=c++17
+-O3
+-g3
+-Wall
+-Wextra
+-Wshadow
+-Wpedantic
+-Wconversion
+-DUSE_RAMULATOR2
+-I../ramulator2/src
+-I../ramulator2/ext/yaml-cpp/include
+-I../ramulator2/ext/spdlog/include
